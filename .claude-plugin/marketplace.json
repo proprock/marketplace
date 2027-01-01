@@ -24,8 +24,8 @@
         "source": "git-subdir",
         "url": "https://github.com/proprock/aHerald.git",
         "path": "plugins/aherald",
-        "ref": "v0.30.6",
-        "sha": "c62f77b5b86aa3597621116a788aa502775f006d"
+        "ref": "v0.31.9",
+        "sha": "8773208f6a4cd950f51b5549747c0ef3d06f263a"
       },
       "description": "Hooks that show an aHerald card when Claude Code finishes, needs permission or fails"
     }
